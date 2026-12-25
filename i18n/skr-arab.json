@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"protectionindicator-desc": "صفحیاں تے تحفظ اشارے شامل کرݨ دے مقصد کیتے بݨائی ڳئی ایکسٹینشن۔",
+	"protectionindicator-explanation-cascading-edit": "ایہ صفحہ \"$2\" تئیں cascading \"ترمیم\" محفوظ ہے۔ ایں صفحے وچ \"ترمیم\" کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-cascading-move": "ایہ صفحہ \"$2\" تئیں cascading \"منتقل\" محفوظ ہے۔ ایں صفحے کوں \"منتقل\" کرݨ کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-normal-edit": "ایہ صفحہ $2 تئیں \"ترمیم\" محفوظ ہے۔ ایں صفحے وچ \"ترمیم\" کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-normal-move": "ایہ صفحہ $2 تئیں \"منتقل\" محفوظ ہے۔ ایں صفحے کوں \"منتقل\" کرݨ کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-normal-create": "ایہ صفحہ $2 تئیں \"بݨاوݨ\" محفوظ ہے۔ ایں صفحے کوں \"بݨاوݨ\" کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-normal-upload": "ایہ فائل $2 تئیں \"اپ لوڈ\" محفوظ ہے۔ ایں فائل کوں \"اپ لوڈ\" کرݨ کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-normal-infinity-edit": "ایہ صفحہ \"ترمیم\" محفوظ ہے۔ ایں صفحے وچ \"ترمیم\" کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-normal-infinity-move": "ایہ صفحہ \"منتقل\" محفوظ ہے۔ ایں صفحے کوں \"منتقل\" کرݨ کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-normal-infinity-create": "ایہ صفحہ \"بݨاوݨ\" محفوظ ہے۔ ایں صفحے کوں \"بݨاوݨ\" کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-normal-infinity-upload": "ایہ فائل \"اپ لوڈ\" محفوظ ہے۔ ایں فائل کوں \"اپ لوڈ\" کرݨ کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-flaggedrevs": "ایہ صفحہ $2 تئیں flaggedrevs محفوظ ہے۔ اپݨیاں ترمیماں دا جائزہ گھنݨ کیتے \"$1\" حق لوڑ ہے۔",
+	"protectionindicator-explanation-flaggedrevs-infinity": "ایہ صفحہ flaggedrevs محفوظ ہے۔ اپݨیاں ترمیماں دا جائزہ گھنݨ کیتے \"$1\" حق لوڑ ہے۔"
+}
